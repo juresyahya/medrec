@@ -1,0 +1,4 @@
+*.xlsx
+!tests/fixture.xlsx
+.superpowers/
+docs/
